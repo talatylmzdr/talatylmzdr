@@ -1,47 +1,61 @@
-# Hi there, I'm Talat Yılmazdere!
+# Hi, I'm Talat Yılmazdere 👋
 
-### About Me
-I am a 3rd-year Computer Engineering student and a passionate Software Developer. I thrive on building scalable applications, automating processes, and bringing innovative SaaS ideas to life.
+**Software Engineer** focused on **AI systems, backend, and full-stack** development.
+3rd-year Computer Engineering student · SAP Security Consultant by day, AI product builder by night.
 
-- **Currently working on:** **AURA** – a proactive SAP Security and GRC (Governance, Risk, and Compliance) SaaS platform.
-- **Currently learning & focusing on:** Advanced System Design, Full-Stack Architecture, and seamless API integrations.
-- **Interests:** SaaS development, localization of global business models, and building efficient automation tools.
-- **Ask me about:** Python, Next.js, and SAP Authorization/Security concepts.
+I like building things that actually ship: scoring engines, semantic search, LLM-powered products, and the unglamorous production hardening that keeps them alive.
 
-### Featured Projects
-
-**AURA - SAP Security & GRC SaaS**
-A proactive platform designed to automate and streamline SAP security processes, authorization tracing, and GRC management. Focused on solving complex enterprise security challenges.
-*Technologies: Python, Next.js, Supabase*
-
-**Campus Transit & Turnstile Integration System**
-An API-driven turnstile and payment integration system developed for school buses. This project streamlines student access and automates fare collection by bridging hardware and software architectures.
-*Technologies: Python, API Integrations, Next.js*
-
-**Homeros**
-[Project description will be here - e.g., A digital agency platform / creative web solution...]
-*Technologies: [e.g., Next.js, React, Tailwind CSS]*
-
-### Tech Stack & Tools
-
-**Languages & Frameworks:**
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-
-**Backend & Database:**
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-
-**Domain Expertise:**
-![SAP](https://img.shields.io/badge/SAP_Security_%26_GRC-0FAAFF?style=for-the-badge&logo=sap&logoColor=white)
-
-### GitHub Stats
-<div align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=talatylmzdr&show_icons=true&theme=radical" alt="Talat's GitHub Stats" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=talatylmzdr&layout=compact&theme=radical" alt="Top Languages" height="150"/>
-</div>
+- 🔭 Building **homer-os** — a production AI influencer–brand matching platform
+- 🧠 Working with **LLMs, RAG, pgvector, and semantic search**
+- 💼 SAP Security Consultant @ PBS Information Technology
+- 🌍 Open to **AI Engineer / Backend / Full-Stack** roles (remote included)
+- 📫 [LinkedIn](https://linkedin.com/in/talat-yilmazdere)
 
 ---
-*Let's connect and build something awesome!*
+
+## 🚀 Featured Project — homer-os
+
+> A live, production-grade AI platform for the Turkish Instagram market.
+> *(Private repository — client/partner work. Happy to walk through the architecture in an interview.)*
+
+**What it does:** A brand enters a campaign brief, and the system returns scored, ranked influencer matches from a pool of 700+ creators using a 6-signal composite scoring engine and semantic search.
+
+**My role (2-person team):** I built the core system end to end — the scoring/matching engine, the AI layer (Claude for reasoning, Gemini for visual analysis, Voyage for embeddings), pgvector semantic search, the full-stack app, and production hardening (Sentry, rate-limiting, health checks, RLS). My teammate handled Instagram scraping.
+
+**Stack:** Next.js 15 · TypeScript · Supabase/PostgreSQL · pgvector (HNSW) · Claude · Gemini · Voyage AI · Apify · GitHub Actions · Vercel · Sentry
+
+**By the numbers:** 732 influencers (646 embedded) · 14 brands · ~12k posts · 1024-dim vectors · ~180ms match latency · 91+ commits
+
+---
+
+## 📂 Other Projects
+
+### ShuttlePay — Campus Transit Payment Platform
+A mobile fintech product that replaces cash top-ups for university shuttle cards. Students load their campus transit card instantly from their phone with a credit/debit card (Visa/Mastercard/Troy), get real-time balance and low-balance alerts, and skip the ATM queue entirely. Built around a real, lived problem at Nişantaşı University (20k+ students). Covers payment integration, school-card API bridging, and a B2B SaaS licensing model.
+**Tech:** Python · Next.js · REST API · Mobile (iOS/Android)
+
+### AURA — SAP Security & GRC SaaS
+A proactive platform to automate SAP security processes, authorization tracing, and GRC (Governance, Risk & Compliance) management. Built on my day-to-day SAP security experience.
+**Tech:** Python · Next.js · Supabase
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages:** Python · TypeScript · JavaScript · Java · C · SQL
+**Frontend:** Next.js · React · React Native
+**Backend & Data:** Supabase · PostgreSQL · pgvector · REST APIs
+**AI / ML:** LLM integrations · RAG · semantic search · embeddings
+**Infra & Ops:** GitHub Actions (CI/CD) · Vercel · Sentry
+**Domain:** SAP Authorization & Security
+
+---
+
+## 📊 GitHub Stats
+
+![Talat's GitHub Stats](https://github-readme-stats.vercel.app/api?username=talatylmzdr&show_icons=true&theme=default&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=talatylmzdr&layout=compact&theme=default&hide_border=true)
+
+---
+
+*Let's build something that ships. 🚀*
