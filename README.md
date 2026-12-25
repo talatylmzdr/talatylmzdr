@@ -1,61 +1,23 @@
-# Hi, I'm Talat Yılmazdere 👋
+# Talat Yılmazdere
 
-**Software Engineer** focused on **AI systems, backend, and full-stack** development.
-3rd-year Computer Engineering student · SAP Security Consultant by day, AI product builder by night.
+Final-year Computer Engineering student in Istanbul. I build LLM products in Python and TypeScript, with business rules in code and evals around the model.
 
-I like building things that actually ship: scoring engines, semantic search, LLM-powered products, and the unglamorous production hardening that keeps them alive.
+## Code you can run
 
-- 🔭 Building **homer-os** — a production AI influencer–brand matching platform
-- 🧠 Working with **LLMs, RAG, pgvector, and semantic search**
-- 💼 SAP Security Consultant @ PBS Information Technology
-- 🌍 Open to **AI Engineer / Backend / Full-Stack** roles (remote included)
-- 📫 [LinkedIn](https://linkedin.com/in/talat-yilmazdere)
+**[klinik-acil-kurallari](https://github.com/talatylmzdr/klinik-acil-kurallari)** (README in Turkish)
+Is a patient's message an emergency? Rules in four languages, a bug that Claude Code introduced, and the fix, compared on 1,000 fictional conversations: missed emergencies went from 11 of 63 to 0 in that set.
 
----
+## Projects (private code, happy to walk through them on a call)
 
-## 🚀 Featured Project — homer-os
+**Curaply, AI front desk for health-tourism clinics** (Sep – Dec 2026, co-founder)
+WhatsApp and phone agent in 4 languages, tested with simulated patients; no clinic has used it. ~2,400 automated tests, a 49-case adversarial eval set and LLM-judge regression evals.
+Python, FastAPI, PostgreSQL, Redis, LiveKit, Claude.
 
-> A live, production-grade AI platform for the Turkish Instagram market.
-> *(Private repository — client/partner work. Happy to walk through the architecture in an interview.)*
+**Influencer matching platform for a marketing agency** (2026, co-developer)
+A campaign brief goes in, a ranked and explained list of creators comes out. I owned the scoring pipeline.
+Next.js, TypeScript, Supabase, pgvector, Voyage embeddings, Claude, Gemini.
 
-**What it does:** A brand enters a campaign brief, and the system returns scored, ranked influencer matches from a pool of 700+ creators using a 6-signal composite scoring engine and semantic search.
+**ShuttlePay, campus card top-up app** (2026)
+Node/Express/TypeScript backend, React Native app, iyzico payments, security scanning in CI.
 
-**My role (2-person team):** I built the core system end to end — the scoring/matching engine, the AI layer (Claude for reasoning, Gemini for visual analysis, Voyage for embeddings), pgvector semantic search, the full-stack app, and production hardening (Sentry, rate-limiting, health checks, RLS). My teammate handled Instagram scraping.
-
-**Stack:** Next.js 15 · TypeScript · Supabase/PostgreSQL · pgvector (HNSW) · Claude · Gemini · Voyage AI · Apify · GitHub Actions · Vercel · Sentry
-
-**By the numbers:** 732 influencers (646 embedded) · 14 brands · ~12k posts · 1024-dim vectors · ~180ms match latency · 91+ commits
-
----
-
-## 📂 Other Projects
-
-### ShuttlePay — Campus Transit Payment Platform
-A mobile fintech product that replaces cash top-ups for university shuttle cards. Students load their campus transit card instantly from their phone with a credit/debit card (Visa/Mastercard/Troy), get real-time balance and low-balance alerts, and skip the ATM queue entirely. Built around a real, lived problem at Nişantaşı University (20k+ students). Covers payment integration, school-card API bridging, and a B2B SaaS licensing model.
-**Tech:** Python · Next.js · REST API · Mobile (iOS/Android)
-
-### AURA — SAP Security & GRC SaaS
-A proactive platform to automate SAP security processes, authorization tracing, and GRC (Governance, Risk & Compliance) management. Built on my day-to-day SAP security experience.
-**Tech:** Python · Next.js · Supabase
-
----
-
-## 🛠️ Tech Stack
-
-**Languages:** Python · TypeScript · JavaScript · Java · C · SQL
-**Frontend:** Next.js · React · React Native
-**Backend & Data:** Supabase · PostgreSQL · pgvector · REST APIs
-**AI / ML:** LLM integrations · RAG · semantic search · embeddings
-**Infra & Ops:** GitHub Actions (CI/CD) · Vercel · Sentry
-**Domain:** SAP Authorization & Security
-
----
-
-## 📊 GitHub Stats
-
-![Talat's GitHub Stats](https://github-readme-stats.vercel.app/api?username=talatylmzdr&show_icons=true&theme=default&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=talatylmzdr&layout=compact&theme=default&hide_border=true)
-
----
-
-*Let's build something that ships. 🚀*
+[LinkedIn](https://www.linkedin.com/in/talat-y%C4%B1lmazdere-67a4aa336/)
